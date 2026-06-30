@@ -1,0 +1,362 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Daniyal Wasim | Premium Front-End Web Developer & Designer</title>
+    <meta name="description" content="Portfolio of Daniyal Wasim, an international-grade Front-End Web Developer & Website Designer specializing in high-performance, futuristic digital products.">
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&family=Space+Grotesk:wght@400;500;700&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <link rel="stylesheet" href="style.css">
+    
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+</head>
+<body>
+
+    <div class="custom-cursor"></div>
+    <div class="custom-cursor-dot"></div>
+
+    <div class="loader-screen" id="loader">
+        <div class="loader-content">
+            <div class="loader-glitch" data-text="DANIYAL WASIM">DANIYAL WASIM</div>
+            <div class="loader-bar"><div class="loader-progress"></div></div>
+        </div>
+    </div>
+
+    <div class="scroll-progress" id="scrollProgress"></div>
+
+    <canvas id="webgl-canvas"></canvas>
+
+    <div class="ambient-glow glow-1"></div>
+    <div class="ambient-glow glow-2"></div>
+
+    <header class="navbar">
+        <div class="nav-container">
+            <a href="#" class="logo">DW<span>.</span></a>
+            <nav class="nav-menu" id="navMenu">
+                <a href="#hero" class="nav-link active-link">Home</a>
+                <a href="#about" class="nav-link">About</a>
+                <a href="#skills" class="nav-link">Skills</a>
+                <a href="#work" class="nav-link">Work</a>
+                <a href="#why-hire-me" class="nav-link">Experience</a>
+                <a href="#contact" class="nav-link">Contact</a>
+            </nav>
+            <div class="hamburger" id="hamburgerMenu">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </div>
+    </header>
+
+    <section id="hero" class="hero-section">
+        <div class="hero-container">
+            <div class="hero-content glass-card reveal-entry">
+                <span class="badge">AVAILABLE FOR GLOBAL PROJECTS</span>
+                <h1 class="hero-title">Hi, I'm <span class="highlight-text">Daniyal Wasim</span></h1>
+                <div class="typing-container">
+                    <span id="typing-text" class="gradient-text"></span><span class="cursor-pipe">|</span>
+                </div>
+                <p class="hero-desc">An elite Front-End Web Developer & Website Designer specializing in engineering hyper-interactive, high-converting premium digital interfaces. I blend cutting-edge UI/UX aesthetics with ultra-clean performance code to scale your brand authority.</p>
+                <div class="hero-buttons">
+                    <a href="#contact" class="btn btn-primary">Hire Me</a>
+                    <a href="#work" class="btn btn-secondary">View My Work</a>
+                </div>
+                <div class="hero-socials">
+                    <a href="#" target="_blank" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                    <a href="#" target="_blank" aria-label="GitHub"><i class="fab fa-github"></i></a>
+                    <a href="https://wa.me/daniyalw302" target="_blank" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+                    <a href="#" target="_blank" aria-label="Fiverr"><i class="fas fa-code"></i></a>
+                    <a href="#" target="_blank" aria-label="Upwork"><i class="fas fa-briefcase"></i></a>
+                </div>
+            </div>
+            
+            <div class="hero-hologram-wrapper reveal-zoom">
+                <div class="ide-hologram class-3d-tilt">
+                    <div class="ide-header">
+                        <span class="dot red"></span><span class="dot yellow"></span><span class="dot green"></span>
+                        <span class="ide-title">daniyal-wasim.js</span>
+                    </div>
+                    <div class="ide-body">
+                        <pre><code><span class="keyword">const</span> developer = {
+  name: <span class="string">'Daniyal Wasim'</span>,
+  role: <span class="string">'Front-End Engineer'</span>,
+  metrics: {
+    cleanCode: <span class="number">true</span>,
+    seoFirst: <span class="number">true</span>,
+    performance: <span class="string">'60fps'</span>
+  },
+  render: () => <span class="string">'Premium UI/UX Assets'</span>
+};</code></pre>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="about" class="about-section scroll-reveal">
+        <div class="section-header">
+            <h2 class="section-title">Architectural Vision</h2>
+            <div class="title-underline"></div>
+        </div>
+        <div class="about-container glass-card">
+            <div class="about-layout">
+                <div class="about-main-text">
+                    <h3>Engineering High-End Interactivity & Elite Digital Identity</h3>
+                    <p>I operate at the precise point where advanced creative vision meets uncompromising logical execution. As an international Front-End Web Developer & Website Designer, I engineer modern, elite digital frameworks configured around mobile-first user mechanics, lightning-fast rendering speeds, and rigid search engine optimizations.</p>
+                    <p>My objective is clear: construct interfaces so visually dominant and performance-optimized that visitors seamlessly convert into high-paying enterprise clients. I discard generalized templates to deliver custom-architected web systems calibrated to scale your online authority.</p>
+                </div>
+                <div class="about-metrics-pill">
+                    <div class="metric-pill-item"><i class="fas fa-microchip"></i> Modern Responsive Core</div>
+                    <div class="metric-pill-item"><i class="fas fa-shield-alt"></i> W3C Clean Semantic Structure</div>
+                    <div class="metric-pill-item"><i class="fas fa-tachometer-alt"></i> High Performance Optimization</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="skills" class="skills-section scroll-reveal">
+        <div class="section-header">
+            <h2 class="section-title">Technical Matrix</h2>
+            <div class="title-underline"></div>
+        </div>
+        <div class="skills-container glass-card">
+            <div class="skills-wrapper">
+                <div class="skill-item">
+                    <div class="skill-meta"><span>HTML5 Standard Hierarchy</span><span class="skill-percent">95%</span></div>
+                    <div class="bar-bg"><div class="bar-fill" data-progress="95%"></div></div>
+                </div>
+                <div class="skill-item">
+                    <div class="skill-meta"><span>CSS3 Architecture & Layout Systems</span><span class="skill-percent">95%</span></div>
+                    <div class="bar-bg"><div class="bar-fill" data-progress="95%"></div></div>
+                </div>
+                <div class="skill-item">
+                    <div class="skill-meta"><span>Advanced Asynchronous JavaScript Engine</span><span class="skill-percent">85%</span></div>
+                    <div class="bar-bg"><div class="bar-fill" data-progress="85%"></div></div>
+                </div>
+                <div class="skill-item">
+                    <div class="skill-meta"><span>Fluid Display Breakpoint Systems</span><span class="skill-percent">95%</span></div>
+                    <div class="bar-bg"><div class="bar-fill" data-progress="95%"></div></div>
+                </div>
+                <div class="skill-item">
+                    <div class="skill-meta"><span>High-End Creative UI/UX Engineering</span><span class="skill-percent">85%</span></div>
+                    <div class="bar-bg"><div class="bar-fill" data-progress="85%"></div></div>
+                </div>
+                <div class="skill-item">
+                    <div class="skill-meta"><span>Git Ecosystem & Production Pipelines</span><span class="skill-percent">90%</span></div>
+                    <div class="bar-bg"><div class="bar-fill" data-progress="90%"></div></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="work" class="work-section">
+        <div class="section-header scroll-reveal">
+            <h2 class="section-title">Production Blueprint Showcase</h2>
+            <div class="title-underline"></div>
+        </div>
+        <div class="work-grid">
+            <div class="project-card glass-card scroll-reveal class-3d-tilt">
+                <div class="project-media">
+                    <div class="media-placeholder gradient-1"></div>
+                    <div class="media-overlay">
+                        <div class="media-actions">
+                            <a href="#" class="btn btn-sm btn-primary"><i class="fas fa-external-link-alt"></i> Live Demo</a>
+                            <a href="#" class="btn btn-sm btn-secondary"><i class="fab fa-github"></i> Repository</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="project-info">
+                    <span class="proj-cat">Enterprise Framework</span>
+                    <h3>Hyper-Scale Corporate Interface</h3>
+                    <p>High-end corporate platform engineered with custom interaction micro-states, asynchronous data pipes, and fluid structural animations.</p>
+                    <div class="proj-tags"><span>HTML5</span><span>CSS Modules</span><span>ES6 Core</span></div>
+                </div>
+            </div>
+            <div class="project-card glass-card scroll-reveal class-3d-tilt">
+                <div class="project-media">
+                    <div class="media-placeholder gradient-2"></div>
+                    <div class="media-overlay">
+                        <div class="media-actions">
+                            <a href="#" class="btn btn-sm btn-primary"><i class="fas fa-external-link-alt"></i> Live Demo</a>
+                            <a href="#" class="btn btn-sm btn-secondary"><i class="fab fa-github"></i> Repository</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="project-info">
+                    <span class="proj-cat">SaaS Interface</span>
+                    <h3>Next-Gen Product Analytics Portal</h3>
+                    <p>A highly sophisticated analytical display dashboard showcasing live performance rendering parameters and secure data structures.</p>
+                    <div class="proj-tags"><span>UI Engineering</span><span>SVG Logic</span><span>JavaScript</span></div>
+                </div>
+            </div>
+            <div class="project-card glass-card scroll-reveal class-3d-tilt">
+                <div class="project-media">
+                    <div class="media-placeholder gradient-3"></div>
+                    <div class="media-overlay">
+                        <div class="media-actions">
+                            <a href="#" class="btn btn-sm btn-primary"><i class="fas fa-external-link-alt"></i> Live Demo</a>
+                            <a href="#" class="btn btn-sm btn-secondary"><i class="fab fa-github"></i> Repository</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="project-info">
+                    <span class="proj-cat">Creative Media</span>
+                    <h3>Bespoke Immersive Brand Engine</h3>
+                    <p>Minimalist luxury web presentation built exclusively around high-fidelity image transformations and global typographic hierarchies.</p>
+                    <div class="proj-tags"><span>Web Optimization</span><span>Dynamic CSS</span></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="why-hire-me" class="why-section">
+        <div class="section-header scroll-reveal">
+            <h2 class="section-title">Execution Parameters</h2>
+            <div class="title-underline"></div>
+        </div>
+        <div class="why-grid">
+            <div class="value-card glass-card scroll-reveal">
+                <div class="value-icon"><i class="fas fa-shield-halved"></i></div>
+                <h4>Clean Code Architecture</h4>
+                <p>Perfect semantic structures designed for direct modular tracking and flawless debugging.</p>
+            </div>
+            <div class="value-card glass-card scroll-reveal">
+                <div class="value-icon"><i class="fas fa-bolt"></i></div>
+                <h4>Fast Delivery Speed</h4>
+                <p>Agile layout workflows designed to meet rigid release dates without lowering product quality.</p>
+            </div>
+            <div class="value-card glass-card scroll-reveal">
+                <div class="value-icon"><i class="fas fa-display"></i></div>
+                <h4>Responsive Frameworks</h4>
+                <p>Flawless continuous layouts engineered perfectly for any screen breakpoint matrix.</p>
+            </div>
+            <div class="value-card glass-card scroll-reveal">
+                <div class="value-icon"><i class="fas fa-bezier-curve"></i></div>
+                <h4>Professional Premium UI</h4>
+                <p>Luxury creative assets crafted explicitly to elevate conversion indicators within seconds.</p>
+            </div>
+            <div class="value-card glass-card scroll-reveal">
+                <div class="value-icon"><i class="fas fa-magnifying-glass"></i></div>
+                <h4>SEO Structural Focus</h4>
+                <p>Data parsing optimized cleanly to secure dominant algorithmic search visibility rankings.</p>
+            </div>
+            <div class="value-card glass-card scroll-reveal">
+                <div class="value-icon"><i class="fas fa-gauge-high"></i></div>
+                <h4>Performance Tuning</h4>
+                <p>Minimal resource overhead mapped purposefully to ensure ultra-smooth 60fps rendering speeds.</p>
+            </div>
+            <div class="value-card glass-card scroll-reveal">
+                <div class="value-icon"><i class="fas fa-comments"></i></div>
+                <h4>Direct Communication</h4>
+                <p>Clear, direct collaborative updates regarding structural sprint updates and system timelines.</p>
+            </div>
+            <div class="value-card glass-card scroll-reveal">
+                <div class="value-icon"><i class="fas fa-circle-check"></i></div>
+                <h4>Client Satisfaction</h4>
+                <p>Iterative code validation ensuring functional deliverables execute exactly as expected.</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="testimonials-section">
+        <div class="section-header scroll-reveal">
+            <h2 class="section-title">Strategic Feedback</h2>
+            <div class="title-underline"></div>
+        </div>
+        <div class="testimonials-grid">
+            <div class="review-card glass-card scroll-reveal">
+                <div class="review-stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
+                <p>"Daniyal engineered a pristine user flow for our software system. Performance speed metrics exceeded our benchmarks while keeping the design remarkably luxurious."</p>
+                <div class="reviewer-meta">
+                    <div class="reviewer-avatar av-1"></div>
+                    <div><h5>Enterprise Client Reference</h5><span>Executive Officer</span></div>
+                </div>
+            </div>
+            <div class="review-card glass-card scroll-reveal">
+                <div class="review-stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
+                <p>"The code base delivered was flawlessly structured and easy to maintain. Our site load speeds dropped dramatically, instantly driving conversion metrics upward."</p>
+                <div class="reviewer-meta">
+                    <div class="reviewer-avatar av-2"></div>
+                    <div><h5>Tech Founder Matrix</h5><span>Product Architecture Lead</span></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="contact-section">
+        <div class="section-header scroll-reveal">
+            <h2 class="section-title">Let's Work Together</h2>
+            <div class="title-underline"></div>
+        </div>
+        <div class="contact-container">
+            <div class="contact-card glass-card scroll-reveal">
+                <h3>Let's Build Something Exceptional</h3>
+                <p class="contact-pitch">Have a project blueprint or architectural system requirement that demands high-level front-end execution? Connect now to secure your development window.</p>
+                
+                <div class="direct-email-box">
+                    <div class="email-icon-wrapper"><i class="fas fa-envelope-open-text"></i></div>
+                    <div>
+                        <span class="email-label">DIRECT EMAIL ADDRESS</span>
+                        <a href="mailto:daniyalw302@gmail.com" class="email-link">daniyalw302@gmail.com</a>
+                    </div>
+                </div>
+                
+                <div class="action-btn-strip">
+                    <a href="mailto:daniyalw302@gmail.com" class="btn btn-primary"><i class="fas fa-paper-plane"></i> Send Email</a>
+                </div>
+
+                <div class="contact-socials-group">
+                    <a href="https://wa.me/daniyalw302" target="_blank" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+                    <a href="#" target="_blank" aria-label="GitHub"><i class="fab fa-github"></i></a>
+                    <a href="#" target="_blank" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                    <a href="#" target="_blank" aria-label="Fiverr"><i class="fas fa-code"></i></a>
+                    <a href="#" target="_blank" aria-label="Upwork"><i class="fas fa-briefcase"></i></a>
+                </div>
+            </div>
+
+            <div class="contact-form-card glass-card scroll-reveal">
+                <form id="portfolioContactForm" class="project-form">
+                    <div class="field-group">
+                        <input type="text" id="form-name" required placeholder=" ">
+                        <label for="form-name">Identity / Company Name</label>
+                    </div>
+                    <div class="field-group">
+                        <input type="email" id="form-email" required placeholder=" ">
+                        <label for="form-email">Secure Return Email</label>
+                    </div>
+                    <div class="field-group">
+                        <input type="text" id="form-subject" required placeholder=" ">
+                        <label for="form-subject">Project Classification</label>
+                    </div>
+                    <div class="field-group">
+                        <textarea id="form-message" rows="4" required placeholder=" "></textarea>
+                        <label for="form-message">Detailed Scope Metrics</label>
+                    </div>
+                    <button type="submit" class="btn btn-primary form-submit-action">Transmit Blueprint</button>
+                </form>
+                <div class="success-overlay" id="successBlock">
+                    <i class="fas fa-circle-check"></i>
+                    <h4>Transmission Logged</h4>
+                    <p>Your technical parameters have updated successfully. Daniyal Wasim will review the file metrics promptly.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="footer-wrapper">
+            <span class="footer-name">Daniyal Wasim</span>
+            <p>&copy; 2026 Daniyal Wasim. All Rights Reserved.</p>
+            <a href="#hero" class="back-to-top" id="backToTop" aria-label="Top Routing"><i class="fas fa-arrow-up"></i></a>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
